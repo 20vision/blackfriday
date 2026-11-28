@@ -4,9 +4,11 @@
   "description": "Offline-first recipe keeper, weekly meal planner, and aisle-sorted grocery list for iPhone, iPad, and Apple Watch. No account; imports Paprika libraries.",
   "category": "lifestyle",
   "platforms": [
-    "iOS"
+    "ios",
+    "ipad",
+    "watch"
   ],
-  "deal": "96% off Lifetime IAP ($24.99 \u2192 $0.99), automatic in-app discount",
+  "deal": "96% off Lifetime IAP ($24.99 → $0.99), automatic in-app discount",
   "pricing": "one-time",
   "price": {
     "regular": 24.99,

@@ -3,8 +3,10 @@
   "url": "https://kollab.im/black-friday",
   "description": "One shared AI workspace for your team — all major models, 1,000+ apps, unlimited seats, one credit pool",
   "category": "ai",
-  "platforms": ["web"],
-  "deal": "Annual Pro $168/yr (reg. $216), Max $1,680/yr (reg. $2,160), plus 15% off all credit packs, auto-applied, no code needed",
+  "platforms": [
+    "web"
+  ],
+  "deal": "Annual Pro $168/yr (was $216), Max $1,680/yr (was $2,160), 15% off credit packs, no code",
   "startDate": "2026-11-24",
   "endDate": "2026-11-30",
   "icon": "https://kollab.im/_next/static/media/kollab-logo.0ual_n5ma_cu5.svg"
